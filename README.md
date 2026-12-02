@@ -156,3 +156,4 @@ Como possibilidades de evolução do projeto, estão previstas:
 O Doe+ foi desenvolvido como parte de uma proposta acadêmica de desenvolvimento de software, com o objetivo de aplicar conhecimentos de programação, desenvolvimento backend, integração de sistemas e construção de APIs REST.
 
 O projeto representa uma implementação inicial de uma ideia maior, que poderá receber novas funcionalidades e evoluções ao longo do tempo.
+## Desenvolvedor: Flávio Gonçalves da Silva
